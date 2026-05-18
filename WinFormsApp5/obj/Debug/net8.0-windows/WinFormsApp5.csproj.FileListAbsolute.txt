@@ -1,0 +1,236 @@
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinForms.C6990A35.Up2Date
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinForms.C6990A35.Up2Date
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\Student\Desktop\Новая папка\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinForms.C6990A35.Up2Date
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+Z:\РПО_2 курс\Разработка программных модулей\Проекты\Ковач Никита\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\prgect\WinFormsApp5\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinForms.C6990A35.Up2Date
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
