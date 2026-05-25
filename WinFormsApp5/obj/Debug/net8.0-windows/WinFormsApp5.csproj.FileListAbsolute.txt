@@ -234,3 +234,14 @@ D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
 D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
 D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
 D:\prgect\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\Student\Documents\sort_to_SKLAD-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.sourcelink.json
